@@ -1,0 +1,17 @@
+crewai
+crewai_tools
+dotenv
+fastmcp
+google
+langchain
+langchain_community
+langchain_core
+langchain_google_genai
+langchain_openai
+langgraph
+nest_asyncio
+openai
+openevolve
+pydantic
+requests
+weaviate
